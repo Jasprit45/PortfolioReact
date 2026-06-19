@@ -10,7 +10,7 @@ export const About = () => {
     return <section id="about" className="min-h-screen flex justify-center items-center py-20">
 
         <RevealOnScroll>
-        <div className="max-w-3xl mx-auto px-4 grid gap-2">
+        <div className="max-w-3xl mx-auto grid gap-2">
             <div>
             <h2 className="text-3xl font-bold mb-8 bg-gradient-to-r from-blue-500 to-cyan-500 bg-clip-text text-transparent">
                About Me 
@@ -72,15 +72,15 @@ export const About = () => {
                 <h3 className="text-xl font-bold mb-4"> Achievements </h3>
                 <ul className="list-disc list-inside text-gray-300 space-y-2 ">
                     <li>
-                        <strong> Solved 500+ problems across coding platforms. 
+                        <strong> Solved 700+ problems across coding platforms. 
                         </strong> 
                     </li>
                     <li>
-                        <strong>  CodeChef — Peak Rating 1487.
+                        <strong> LeetCode Knight — Peak Rating 1881.
                         </strong> 
                     </li>
                     <li>
-                        <strong> Peak Rating 1666 on LeetCode.
+                        <strong> CodeChef 2-Star — Peak Rating 1577.
                         </strong> 
                     </li>
                     
