@@ -49,7 +49,7 @@ export const Navbar = ({ menuOpen, setMenuOpen }) => {
               Contact
             </a>
             <a
-              href="/portfolioReact/resume.pdf"
+              href={`${import.meta.env.BASE_URL}resume.pdf`}
               download={"Sardar_Jasprit_Singh.pdf"}
               className="text-gray-300 hover:text-white transition-colors"
             >

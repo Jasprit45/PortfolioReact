@@ -58,7 +58,7 @@ export const MobileMenu = ({ menuOpen, setMenuOpen }) => {
         Contact
       </a>
       <a
-        href="/portfolioReact/resume.pdf"
+        href={`${import.meta.env.BASE_URL}resume.pdf`}
         download={"Sardar_Jasprit_Singh.pdf"}
         onClick={() => setMenuOpen(false)}
         className={`text-2xl font-semibold text-white my-4 transform transition-transform duration-300
