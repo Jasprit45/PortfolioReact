@@ -1,43 +1,63 @@
-import { useEffect } from "react"
+import { useEffect } from "react";
 
+export const Navbar = ({ menuOpen, setMenuOpen }) => {
+  useEffect(() => {
+    document.body.style.overflow = menuOpen ? "hidden" : "";
+  }, [menuOpen]);
 
-export const Navbar = ({menuOpen, setMenuOpen}) => {
+  return (
+    <nav className="fixed top-0 left-0 w-full z-40 bg-[rgba(10,10,10,0.8)] backdrop-blur-lg border-white/10">
+      <div className="max-w-6xl w-full mx-auto px-4 ">
+        <div className="flex justify-between items-center h-16 w-full ">
+          <a href="#home" className="font-mono text-xl  font-bold text-white">
+            <span className="text-blue-500">jasprit</span>
+          </a>
 
-    useEffect(()=>{
-        document.body.style.overflow = menuOpen ? "hidden" : ""
-    }, [menuOpen]);
+          <div
+            className="text-2xl cursor-pointer z-40  md:hidden"
+            onClick={() => {
+              setMenuOpen((prev) => !prev);
+            }}
+          >
+            &#9776;
+          </div>
 
-    return <nav className="fixed top-0 left-0 w-full z-40 bg-[rgba(10,10,10,0.8)] backdrop-blur-lg border-white/10">
-        <div className="max-w-6xl w-full mx-auto px-4 ">
-            <div className="flex justify-between items-center h-16 w-full ">
-                <a href="#home" className="font-mono text-xl  font-bold text-white">
-                    <span className="text-blue-500">jasprit</span>
-                </a>
+          <div className="hidden md:flex items-center space-x-8 ">
+            <a
+              href="#home"
+              className="text-gray-300 hover:text-white transition-colors"
+            >
+              Home
+            </a>
 
-                <div className="text-2xl cursor-pointer z-40  md:hidden" onClick={()=>{setMenuOpen((prev)=> !prev)}}>
-                    &#9776;
-                </div>
-
-                <div className="hidden md:flex items-center space-x-8 ">
-                    <a href="#home" className="text-gray-300 hover:text-white transition-colors">
-                        Home
-                    </a>
-
-                    <a href="#about" className="text-gray-300 hover:text-white transition-colors">
-                        About
-                    </a>
-                    <a href="#projects" className="text-gray-300 hover:text-white transition-colors">
-                        Project
-                    </a>
-                    <a href="#contact" className="text-gray-300 hover:text-white transition-colors">
-                        Contact
-                    </a>
-                    <a href="/ProtfolioReact/resume.pdf" download={"Sardar_Jasprit_Singh.pdf"}  className="text-gray-300 hover:text-white transition-colors">
-                        Resume
-                    </a>
-                </div>
-
-            </div>
+            <a
+              href="#about"
+              className="text-gray-300 hover:text-white transition-colors"
+            >
+              About
+            </a>
+            <a
+              href="#projects"
+              className="text-gray-300 hover:text-white transition-colors"
+            >
+              Project
+            </a>
+            <a
+              href="#contact"
+              className="text-gray-300 hover:text-white transition-colors"
+            >
+              Contact
+            </a>
+            <a
+              href="/portfolioReact/resume.pdf"
+              download={"Sardar_Jasprit_Singh.pdf"}
+              className="text-gray-300 hover:text-white transition-colors"
+            >
+              Resume
+            </a>
+          </div>
         </div>
+      </div>
     </nav>
-}
+  );
+};
